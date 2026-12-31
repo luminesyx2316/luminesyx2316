@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-学生，轻 dev，人，活的。目前高一。
+学生，轻 dev，人，活的。[Lingmo OS](https://github.com/LingmoOS) 组织主要成员。目前高一。
 
 平时闲着会写点项目，混 IT 圈的很多圈子，主要是刷机圈和 distro 圈。会的东西挺多的，但是都不怎么精。
 

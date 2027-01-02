@@ -38,3 +38,6 @@ I hold a cautious view toward "vibe coding" and I am quite pessimistic about the
 ![Google Gemini](https://img.shields.io/badge/google%20gemini-%238E75B2.svg?style=for-the-badge&logo=google%20gemini&logoColor=white)
 ![OpenCode](https://img.shields.io/badge/opencode-%23000000.svg?style=for-the-badge&logo=opencode&logoColor=ffffff)
 ![DeepSeek](https://img.shields.io/badge/DeepSeek-%235786FE.svg?style=for-the-badge&logo=deepseek&logoColor=white)
+
+现在很穷，欢迎喂我吃饭。
+[爱发电](https://ifdian.net/a/walterfang)
